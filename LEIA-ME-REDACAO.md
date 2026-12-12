@@ -19,7 +19,7 @@ Para alterar o backend futuramente:
 3. Para atualizar o código do Worker, rode `npx wrangler deploy`.
 4. Para cadastrar ou substituir a chave, rode `npx wrangler secret put GEMINI_API_KEY` e cole a chave no prompt do terminal. O segredo não é exibido nem salvo nos arquivos do site.
 
-O endpoint configurado em `essay-config.js` é `https://fatec-essay-review.nicolasruizgomes.workers.dev/analyze`. Se recriar o Worker com outro endereço, atualize esse arquivo e publique novamente o site.
+O endpoint configurado em `essay-config.js` é `https://fatec-essay-review.nicolas-ruizgomes.workers.dev/analyze`. Se recriar o Worker com outro endereço, atualize esse arquivo e publique novamente o site.
 
 **Importante:** o texto só é enviado ao serviço externo quando a pessoa clica em **“Analisar com IA · enviar texto”**. O Worker não salva redações. Consulte as condições de uso e limites atuais do Gemini; a disponibilidade e os limites do plano gratuito podem mudar, e o Google informa como os dados da modalidade gratuita podem ser tratados. [Preços e condições do Gemini API](https://ai.google.dev/gemini-api/docs/pricing).
 
