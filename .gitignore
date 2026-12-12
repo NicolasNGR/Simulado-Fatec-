@@ -1,0 +1,15 @@
+# Credenciais e variáveis locais
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Cache e dependências locais do Wrangler/Node
+worker/.wrangler/
+node_modules/
+
+# Arquivos temporários do sistema/editor
+.DS_Store
+Thumbs.db
+*.log

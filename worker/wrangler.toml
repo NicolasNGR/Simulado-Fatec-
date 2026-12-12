@@ -1,0 +1,9 @@
+name = "fatec-essay-review"
+account_id = "cd726bd66521cbc10b3de3e23485ebfe"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+
+[vars]
+# Ajuste para o domínio de publicação do seu GitHub Pages antes de publicar.
+ALLOWED_ORIGINS = "https://nicolasngr.github.io,http://localhost:8765,http://127.0.0.1:8765"
+GEMINI_MODEL = "gemini-2.5-flash"
